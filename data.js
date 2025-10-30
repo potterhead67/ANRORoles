@@ -454,7 +454,7 @@ const roleDescriptions = {
     },
     "Stratocratic Military Police": {
         description: "Military police with enforcement authority",
-        requirements: "",
+        requirements: "Be an SMP",
         points: "N/A",
         category: "ranks"
     },
@@ -521,7 +521,7 @@ const roleDescriptions = {
         category: "certifications"
     },
     "Supervisor Eligible": {
-        description: "",
+        description: "Qualified for supervisor certification",
         requirements: "",
         points: "",
         category: "certifications"
@@ -540,24 +540,24 @@ const roleDescriptions = {
     },
     "Emergency Certified": {
         description: "Qualified to handle emergency situations and procedures",
-        requirements: "",
+        requirements: "Complete an emergency certification",
         points: "",
         category: "certifications"
     },
     "Turbine Certified": {
         description: "Certified to operate turbine systems",
-        requirements: "",
+        requirements: "Complete a turbine certification",
         points: "",
         category: "certifications"
     },
     "Solo Certified": {
         description: "Qualified for independent solo operations",
-        requirements: "",
+        requirements: "Complete a solo certification",
         points: "",
         category: "certifications"
     },
     "Sleep Cert": {
-        description: "",
+        description: "Qualified to sleep in the middle of the job",
         requirements: "",
         points: "",
         category: "certifications"
